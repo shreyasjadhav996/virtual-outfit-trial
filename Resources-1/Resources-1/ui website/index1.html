@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Outfit Trial</title>
+    <link rel="stylesheet" href="style.css">
+    
+    
+</head>
+<body>
+    <section class="showcase">
+        <header>
+          <h2 class="logo">Virtual Outfit Trial</h2>
+          <div class="toggle"></div>
+        </header>
+        <video src="mp3 video/vecteezy_a-close-up-of-a-rack-of-clothes-with-a-variety-of-shirts_33841848.mp4"autoplay loop muted plays-inline></video>
+        <div class="overlay"></div>
+        <div class="text">
+          <h2>Never Stop  </h2> 
+          <h3>Exploring The Clothes</h3>
+          <a href="/Resources-1/page.html" target="_blank">Shop Now</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://www.facebook.com/pranil.bhalerao.19" target="_blank"><img src="imgs/facebook-logo.png"></a></li>
+          <li><a href="http://instagram.com/pranil_b_" target="_blank"><img src="imgs/instagram-logo.png"></a></li>
+          <li><a href="https://twitter.com/pranil12082002" target="_blank"><img src="imgs/twitter-logo.png"></a></li>
+        </ul>
+      </section>
+      <div class="menu">
+        <ul>
+          <li><a href="/Resources-1/ui website/index1.html">Home</a></li>
+          <li><a href="/Resources-1/page.html" target="_blank">Catalog</a></li>
+            
+        </ul>
+      </div>
+      <script>
+          const menuToggle = document.querySelector('.toggle');
+      const showcase = document.querySelector('.showcase');
+
+      menuToggle.addEventListener('click', () => {
+        menuToggle.classList.toggle('active');
+        showcase.classList.toggle('active');
+      })
+      </script>
+</body>
+</html>
